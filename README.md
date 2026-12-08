@@ -1,5 +1,5 @@
 # 💰 CLV Manager — Customer Lifetime Value Manager on Databricks
-
+# This is a demo project to remember the principles I learnt on SAP Track 2026(Kolkata) 
 **clv-manager** is a [Databricks App](https://docs.databricks.com/aws/en/dev-tools/databricks-apps/) (Streamlit) for viewing, filtering, searching, and tracking **customer lifetime value (CLV)**. It computes per-customer CLV metrics from Databricks sample data, mirrors them into a **Lakebase Postgres** (OLTP) database, and deep-links into a connected **AI/BI dashboard** — a compact end-to-end demo of the modern Databricks lakehouse + apps stack.
 
 ---
